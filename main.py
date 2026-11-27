@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "Hello! My first cloud web application is working."
+        return "Welcome! This is YOUR NAME Cloud Computing Lab 5"
 
 
 if __name__ == "__main__":
